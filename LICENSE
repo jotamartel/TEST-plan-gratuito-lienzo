@@ -1,0 +1,79 @@
+Lienzo Source-Available License (draft — pending legal review)
+
+Copyright (c) 2026 Lienzo contributors
+
+This license governs use of the "Lienzo" source code made available in this
+repository and in the `@lienzo/core` package published on the public npm
+registry (the "Software"). The copy of the license distributed with each
+release of the Software applies to that release. This text is a draft; the
+copyright holders may revise it to its final form on legal advice before the
+first stable release. Until that final form is published, every clause below
+applies as written.
+
+1. Grant.
+   Subject to the terms of this license, the copyright holders grant you,
+   for no fee, a worldwide, non-exclusive, non-transferable, non-sublicensable
+   license to download, install, inspect, modify and run the Software in
+   source and binary form, for the Permitted Purpose only.
+
+2. Permitted Purpose.
+   You may use the Software only to build, operate and maintain a Shopify
+   storefront or related site for a Shopify store that is actively using the
+   Lienzo app installed from the Shopify App Store, or that is served under
+   an active engagement with a Lienzo agency partner. The Software may also
+   be used to evaluate Lienzo on a Shopify development store ("partner dev
+   store") for up to ninety (90) days, and for private study and testing on
+   your own machine. No other use is licensed.
+
+3. No competing offering.
+   You may not distribute, publish, host, sublicense, lease, resell or
+   otherwise make the Software available, in whole or in substantial part, as
+   a hosted service, as a software-as-a-service product, as a content
+   management system or visual editor, or as a storefront builder, to any
+   third party. You may not use the Software to create a product or service
+   that competes with Lienzo or its editor. You may fork the Software and
+   distribute your changes under this same license, but only to another party
+   whose use falls within the Permitted Purpose.
+
+4. Attribution.
+   You must keep every copyright notice, this license and every notice of
+   the original authors in the Software. Derivative works must say they are
+   based on Lienzo and must not use the name "Lienzo" or any Lienzo mark in a
+   way that suggests endorsement without prior written permission.
+
+5. Trademarks.
+   This license grants no rights in the name "Lienzo" or in any Lienzo
+   trademark, service mark or logo. Those marks remain the property of their
+   owners.
+
+6. Termination.
+   This license ends automatically if you breach any of its terms, if the
+   Shopify store on whose behalf you are using the Software stops using the
+   Lienzo app or ends its agency engagement, or when the ninety-day
+   evaluation period in clause 2 ends. On termination you must stop using
+   the Software and destroy every copy you hold, except that files already
+   published to end users under this license may remain in place.
+
+7. No warranty.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING WITHOUT LIMITATION ANY WARRANTY OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT OR
+   NON-INFRINGEMENT. THE COPYRIGHT HOLDERS MAKE NO WARRANTY THAT THE
+   SOFTWARE WILL BE SECURE, ERROR-FREE OR UNINTERRUPTED, AND YOU USE THE
+   SOFTWARE AT YOUR OWN RISK.
+
+8. No liability.
+   TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL THE
+   COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+   SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, LOST PROFITS, LOST
+   REVENUE, LOST DATA OR THE COST OF SUBSTITUTE GOODS OR SERVICES, ARISING
+   OUT OF OR RELATED TO THIS LICENSE OR YOUR USE OF THE SOFTWARE, WHETHER IN
+   CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE,
+   EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+9. Governing law.
+   This license is governed by the laws of the jurisdiction the copyright
+   holders designate in the final form of this license. Pending that
+   designation, nothing in this license is a submission to any particular
+   jurisdiction, and the choice of forum for any dispute is reserved for
+   that final form.

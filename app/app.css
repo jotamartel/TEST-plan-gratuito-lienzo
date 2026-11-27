@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import '@lienzo/core/styles.css';
+@source "../lienzo";
+
+/* Design tokens: replace these with the store's brand. The package styles.css ships Lienzo-wide defaults;
+   anything here overrides them. */
+:root {
+  --lz-paper: #fbf9f6;
+  --lz-sand: #efe8de;
+  --lz-ink: #1d1b19;
+  --lz-muted: #6b645c;
+  --lz-line: #d8cfc3;
+  --lz-accent: #9a4b2f;
+  --lz-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --lz-serif:
+    'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia,
+    serif;
+}
+
+body {
+  background: var(--lz-paper);
+  color: var(--lz-ink);
+  font-family: var(--lz-sans);
+}

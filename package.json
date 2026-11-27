@@ -1,0 +1,50 @@
+{
+  "name": "lienzo-storefront",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Lienzo storefront on Shopify Oxygen. Reads the merchant's pages from Shopify and renders them with the sections @lienzo/core ships.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "react-router build",
+    "preview": "react-router build && vite preview",
+    "preview:serve": "vite preview",
+    "deploy": "shopify hydrogen deploy --build-command \"npm run build\" --assets-dir build/client --worker-dir build/server",
+    "typecheck": "react-router typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "@lienzo/core": "file:./vendor/lienzo-core-0.5.0.tgz",
+    "@shopify/hydrogen": "2026.10.1",
+    "dompurify": "^3.4.17",
+    "hamo": "^1.0.3",
+    "isbot": "^5.2.2",
+    "lenis": "2.0.0-dev.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-router": "7.18.4",
+    "sanitize-html": "^2.18.1",
+    "server-only": "^0.0.1",
+    "tempus": "^1.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7",
+    "@react-router/dev": "7.18.4",
+    "@shopify/cli": "^4.9.4",
+    "@shopify/mini-oxygen": "^4.2.3",
+    "@shopify/oxygen-workers-types": "^4.2.0",
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.16.2",
+    "babel-plugin-react-compiler": "1.0.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite": "7.3.7",
+    "vite-plugin-babel": "1.7.3"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
